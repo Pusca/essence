@@ -1,0 +1,24 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets / config
+.env
+.env.*
+wp-config.php
+
+# Uploads & cache
+wp-content/uploads/
+wp-content/cache/
+wp-content/w3tc-config/
+wp-content/advanced-cache.php
+
+# Logs
+*.log
+
+# DB dumps
+*.sql
+*.sql.gz
+
